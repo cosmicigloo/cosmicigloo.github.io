@@ -1,3 +1,18 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "id": "e9eeacaf-c4a7-411f-8696-67c798252a88",
+      "title": "ccccc",
+      "slug": "ccccc",
+      "description": "ccc",
+      "url": "/cccc/",
+      "tags": [],
+      "status": "live",
+      "featured": true,
+      "visible": true,
+      "order": 0,
+      "createdAt": "2026-12-26T07:11:14.382Z",
+      "updatedAt": "2026-12-26T07:11:14.382Z"
+    }
+  ]
 }
