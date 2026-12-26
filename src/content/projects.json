@@ -1,3 +1,24 @@
 {
-  "projects": []
+  "projects": [
+    {
+      "id": "debf074b-3026-4d9e-b509-e951f055f863",
+      "title": "Toolarium",
+      "slug": "toolarium",
+      "description": "20 free tools · Created by @cosmicigloo",
+      "url": "https://cosmicigloo.github.io/toolarium/",
+      "repoUrl": "https://github.com/cosmicigloo/toolarium",
+      "tags": [
+        "Next.js",
+        "Tools",
+        "Useful"
+      ],
+      "status": "live",
+      "featured": true,
+      "visible": true,
+      "coverImage": "/projects/toolarium-my4akx1k-zios.png",
+      "order": 0,
+      "createdAt": "2026-12-26T10:44:05.535Z",
+      "updatedAt": "2026-12-26T10:44:05.535Z"
+    }
+  ]
 }
