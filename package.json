@@ -7,7 +7,7 @@
     "build": "next build",
     "preview": "node scripts/serve.mjs",
     "lint": "eslint .",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run"
   },
   "engines": {
