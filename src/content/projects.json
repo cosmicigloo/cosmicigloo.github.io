@@ -1,6 +1,26 @@
 {
   "projects": [
     {
+      "id": "83c0a3d0-34ee-47f4-8b5d-c439549684f1",
+      "title": "PDF-Web",
+      "slug": "pdf-web",
+      "description": "Edit any PDF. Right in your browser.",
+      "url": "https://cosmicigloo.github.io/pdf-web/",
+      "repoUrl": "https://cosmicigloo.github.io/pdf-web/",
+      "tags": [
+        "Next.js",
+        "PDF",
+        "editor"
+      ],
+      "status": "live",
+      "featured": true,
+      "visible": true,
+      "coverImage": "/projects/pdf-web-my5hso3g-13ch.png",
+      "order": 0,
+      "createdAt": "2026-12-27T06:53:50.602Z",
+      "updatedAt": "2026-12-27T06:53:50.602Z"
+    },
+    {
       "id": "debf074b-3026-4d9e-b509-e951f055f863",
       "title": "Toolarium",
       "slug": "toolarium",
@@ -16,7 +36,7 @@
       "featured": true,
       "visible": true,
       "coverImage": "/projects/toolarium-my4aqs2s-3ohj.png",
-      "order": 0,
+      "order": 1,
       "createdAt": "2026-12-26T10:44:05.535Z",
       "updatedAt": "2026-12-26T10:48:39.084Z"
     }
